@@ -1,0 +1,3 @@
+# Trusted domain suffixes that the detector should never flag (one per line).
+# Add your organisation's internal domains and services that poll periodically.
+# example: corp.example.co.il
